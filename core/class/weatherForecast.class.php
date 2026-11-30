@@ -2449,7 +2449,7 @@ log::add(__CLASS__, 'info', "    Downloading meteoAlarm info for $country / $reg
         }
         $changed = $this->checkAndUpdateCmd($cmdTemp, $weatherTemp, date('Y-m-d H:i:s', $current['last_updated_epoch'])) || $changed;
       }
-      $changed = $this->checkAndUpdateCmd('feels_like', $current['feels_like_c']) || $changed;
+      $changed = $this->checkAndUpdateCmd('feels_like', $current['feelslike_c']) || $changed;
       $changed = $this->checkAndUpdateCmd('humidity', $current['humidity']) || $changed;
       $changed = $this->checkAndUpdateCmd('pressure', $current['pressure_mb']) || $changed;
       $weatherDesc = $current['condition']['text'];
